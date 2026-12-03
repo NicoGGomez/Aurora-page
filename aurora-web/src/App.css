@@ -101,6 +101,37 @@
   font-size: 15px;
 }
 
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.hero-actions .explore-button {
+  margin-top: 0;
+}
+
+.github-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 13px 22px;
+  font-size: 13px;
+  transition: .25s;
+}
+
+.github-button:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  transform: translateY(-3px);
+}
+
 /* ORB */
 
 .orb-container {
@@ -283,6 +314,12 @@ footer p {
 }
 
 /* RESPONSIVE */
+
+@media (max-width: 450px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+}
 
 @media (max-width: 850px) {
   .capabilities-grid {

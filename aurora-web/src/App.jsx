@@ -1,6 +1,14 @@
 
 import { useState } from "react";
-import { ArrowDown, ArrowRight, Mic, Monitor, Brain, AudioLines } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowRight,
+  Mic,
+  Monitor,
+  Brain,
+  AudioLines,
+  ExternalLink
+} from "lucide-react";
 
 import Navbar from "./components/NavBar";
 import AuroraOrb from "./components/AuroraOrbs";
@@ -63,10 +71,27 @@ function App() {
           Inteligencia en desarrollo
         </span>
 
-        <a href="#capacidades" className="explore-button">
+        {/* <a href="#capacidades" className="explore-button">
           Explorar Aurora
           <ArrowDown size={17} />
-        </a>
+        </a> */}
+
+        <div className="hero-actions">
+          <a href="#capacidades" className="explore-button">
+            Explorar Aurora
+            <ArrowDown size={17} />
+          </a>
+
+          <a
+            href="https://github.com/NicoGGomez/Aurora"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="github-button"
+          >
+            <ExternalLink size={18} />
+            Ver en GitHub
+          </a>
+        </div>
       </section>
 
       <section className="capabilities" id="capacidades">
